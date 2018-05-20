@@ -29,3 +29,10 @@
 | d     | Light Magenta |
 | e     | Light Brown   |
 | f     | White         |
+
+## Port maps
+
+### Keyboard
+- `0x60`: The data
+- `0x64`: The status
+
